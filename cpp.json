@@ -1,0 +1,113 @@
+{
+    "1": {
+        "prefix": "bits",
+        "body": [
+            "#include <bits/stdc++.h>",
+            "using namespace std;",
+            "#define endl '\\n'",
+            "",
+            "int main()",
+            "{",
+            "    ios_base::sync_with_stdio(false);",
+            "    cin.tie(NULL);",
+            "",
+            "    $0",
+            "    return 0;",
+            "}"
+        ],
+        "description": "1"
+    },
+    "2": {
+        "prefix": "limit",
+        "body": [
+            "int limit;",
+            "cin >> limit;",
+            "",
+            "for (int t = 0; t < limit; t++)",
+            "{",
+            "    $0",
+            "}"
+        ],
+        "description": "2"
+    },
+    "3": {
+        "prefix": "arr",
+        "body": [
+            "int *array = new int[limit];",
+            "for (int i = 0; i < limit; i++)",
+            "{",
+            "    cin >> array[i];",
+            "}"
+        ],
+        "description": "3"
+    },
+    "4": {
+        "prefix": "cls",
+        "body": [
+            "class $0",
+            "{",
+            "public:",
+            "    ",
+            "",
+            "};"
+        ],
+        "description": "4"
+    },
+    "5": {
+        "prefix": "count",
+        "body": [
+            "int count;",
+            "cin >> count;",
+            "",
+            "for (int i = 0; i < count; i++)",
+            "{",
+            "    $0",
+            "}"
+        ],
+        "description": "5"
+    },
+    "6": {
+        "prefix": "cia",
+        "body": [
+            "int a;",
+            "cin >> a;"
+        ],
+        "description": "6"
+    },
+    "7": {
+        "prefix": "node",
+        "body": [
+            "class Node",
+            "{",
+            "public:",
+            "    int val;",
+            "    Node *next;",
+            "    Node *prev;",
+            "    Node(int val)",
+            "    {",
+            "        this->val = val;",
+            "        this->next = NULL;",
+            "        this->prev = NULL;",
+            "    }",
+            "};"
+        ],
+        "description": "7"
+    },
+    "8": {
+        "prefix": "dlist",
+        "body": [
+            "list<int> l;",
+            "int val;",
+            "while ((cin >> val && val != -1))",
+            "{",
+            "    l.push_back(val);",
+            "}",
+            "",
+            "for (auto it : l)",
+            "{",
+            "    cout << it << \" \";",
+            "}"
+        ],
+        "description": "8"
+    }
+}
