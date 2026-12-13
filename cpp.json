@@ -4,15 +4,21 @@
         "body": [
             "#include <bits/stdc++.h>",
             "using namespace std;",
+            "",
             "#define endl '\\n'",
+            "#define FAST_IO                       \\",
+            "    ios_base::sync_with_stdio(false); \\",
+            "    cin.tie(nullptr)",
+            "",
+            "void solve()",
+            "{",
+            "    $0",
+            "}",
             "",
             "int main()",
             "{",
-            "    ios_base::sync_with_stdio(false);",
-            "    cin.tie(NULL);",
-            "",
-            "    $0",
-            "    return 0;",
+            "    FAST_IO;",
+            "    $1",
             "}"
         ],
         "description": "1"
@@ -25,7 +31,7 @@
             "",
             "for (int t = 0; t < limit; t++)",
             "{",
-            "    $0",
+            "    solve();",
             "}"
         ],
         "description": "2"
